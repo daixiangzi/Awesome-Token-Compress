@@ -80,6 +80,8 @@ Training-Free and Budget-Adaptive Token Pruning](https://arxiv.org/pdf/2605.2965
 
 - <img alt="arXiv" src="https://img.shields.io/badge/arXiv-2605.09429-red?logo=arxiv" height="14" /> [EVADING VISUAL APHASIA: CONTRASTIVE ADAPTIVE SEMANTIC TOKEN PRUNING FOR VISION-LANGUAGE MODELS](https://arxiv.org/pdf/2605.09429). [COAST;]
 
+- <img alt="arXiv" src="https://img.shields.io/badge/arXiv-2605.07019-red?logo=arxiv" height="14" /> [LensVLM: Selective Context Expansion for Compressed Visual Representation of Text](https://arxiv.org/pdf/2605.07019). [LensVLM;NeurIPS 2026;[GitHub](https://github.com/apple-aiml-research/ml-lensvlm)]
+
 - <img alt="arXiv" src="https://img.shields.io/badge/arXiv-2604.17087-red?logo=arxiv" height="14" /> [EvoComp: Learning Visual Token Compression for Multimodal Large Language Models via Semantic-Guided Evolutionary Labeling](https://arxiv.org/pdf/2604.17087). [EvoComp;]
 
 
