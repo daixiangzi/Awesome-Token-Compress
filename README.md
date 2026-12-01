@@ -3,6 +3,12 @@
 ## VLM
 
 ### 2026
+
+-  <img alt="arXiv" src="https://img.shields.io/badge/arXiv-2611.41374-red?logo=arxiv" height="14" /> [Beyond Pairwise Similarity: Efficient Token Compression via Spatiotemporal Basis Construction in Video Large Language Models](https://arxiv.org/pdf/2611.41374). [MTRC;Video]
+
+-  <img alt="arXiv" src="https://img.shields.io/badge/arXiv-2611.39210-red?logo=arxiv" height="14" /> [CORA: Geometry- and Question-Aware Token Pruning for Multi-View 3D Reasoning in VLMs](https://arxiv.org/pdf/2611.39210). [CORA;3D Geometry]
+
+
 -  <img alt="arXiv" src="https://img.shields.io/badge/arXiv-2611.15069-red?logo=arxiv" height="14" /> [DiFiT: Distribution-Fidelity-guided Visual Token Pruning for
 Multimodal Large Language Models](https://arxiv.org/pdf/2611.15069). [DiFiT;]
 
