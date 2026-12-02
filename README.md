@@ -360,5 +360,10 @@ Reduction](https://arxiv.org/pdf/2604.00827) . [VPP;[Github](https://github.com/
 - <img alt="arXiv" src="https://img.shields.io/badge/arXiv-2106.02034-red?logo=arxiv" height="14" /> [DynamicViT: Efficient Vision Transformers with Dynamic Token Sparsificationr](https://arxiv.org/abs/2106.02034) . [DynamicViT;NeurIPS 2021;[Github](https://github.com/raoyongming/DynamicViT)]
   
 
+## Diffusion
+### 2026
+
+-  <img alt="arXiv" src="https://img.shields.io/badge/arXiv-2611.31184-red?logo=arxiv" height="14" /> [On-Policy Codec Distillation for Efficient All-in-One Video Generation](https://arxiv.org/pdf/2611.31184). [CodecOPSD;Image;Video;[GitHub](https://github.com/Kiteretsu77/CodecOPSD)]
+
 
 
